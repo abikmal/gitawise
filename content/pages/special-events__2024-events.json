@@ -1,0 +1,31 @@
+{
+  "path": "/special-events/2024-events",
+  "title": "2024 - Events",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "2024 - Events"
+    },
+    {
+      "type": "paragraph",
+      "text": "2024 - Ram Bhajan's Live Concert"
+    },
+    {
+      "type": "paragraph",
+      "text": "2024 - Picnic"
+    },
+    {
+      "type": "paragraph",
+      "text": "2024 - Annual Day"
+    },
+    {
+      "type": "paragraph",
+      "text": "2024 - Damodara Delights"
+    },
+    {
+      "type": "paragraph",
+      "text": "2024 - Gita Jayanthi Celebrations"
+    }
+  ]
+}

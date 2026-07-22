@@ -1,0 +1,10 @@
+import { chromium } from "playwright";
+const [url, out, scrollY = "0"] = process.argv.slice(2);
+const browser = await chromium.launch();
+const page = await browser.newPage({ viewport: { width: 1280, height: 1000 } });
+await page.goto(url, { waitUntil: "networkidle", timeout: 60000 }).catch(() => {});
+await page.evaluate((y) => window.scrollTo(0, Number(y)), scrollY);
+await page.waitForTimeout(1200);
+await page.screenshot({ path: out });
+console.log("saved", out);
+await browser.close();

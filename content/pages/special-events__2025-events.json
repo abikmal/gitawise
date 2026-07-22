@@ -1,0 +1,15 @@
+{
+  "path": "/special-events/2025-events",
+  "title": "2025 - Events",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "2025 - Events"
+    },
+    {
+      "type": "paragraph",
+      "text": "2025 - High School Success Session"
+    }
+  ]
+}

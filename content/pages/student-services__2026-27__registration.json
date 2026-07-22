@@ -1,0 +1,24 @@
+{
+  "path": "/student-services/2026-27/registration",
+  "title": "Registration",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Registration (2026-27)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Please fill out the below google form"
+    },
+    {
+      "type": "paragraph",
+      "text": "https://forms.gle/Nznco3KqnNWtuKn89"
+    },
+    {
+      "type": "link",
+      "href": "https://nam11.safelinks.protection.outlook.com/?url=https%3A%2F%2Fforms.gle%2FNznco3KqnNWtuKn89&data=05%7C02%7Caruna.bikmal%40lexisnexisrisk.com%7Cdc71a729942f40a382d108deceb7a68a%7C9274ee3f94254109a27f9fb15c10675d%7C0%7C0%7C639175485332873284%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=GUfp1YjaNTMWlnJT9dKMF1AVP%2B%2Bc00PKMjWCOwhBfAc%3D&reserved=0",
+      "text": "https://forms.gle/Nznco3KqnNWtuKn89"
+    }
+  ]
+}

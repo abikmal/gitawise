@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+@theme {
+  /* ---- GitaWise palette: warm spiritual ---- */
+  /* Saffron / flame — primary (site's heritage orange #ef7f07 family) */
+  --color-flame-50: #fef7ee;
+  --color-flame-100: #fdecd7;
+  --color-flame-200: #fad5ae;
+  --color-flame-300: #f6b77b;
+  --color-flame-400: #f19045;
+  --color-flame-500: #ed7420;
+  --color-flame-600: #de5a16;
+  --color-flame-700: #b84314;
+  --color-flame-800: #933618;
+  --color-flame-900: #762f16;
+  --color-flame-950: #401509;
+
+  /* Deep royal indigo — text & dark sections */
+  --color-royal-50: #f2f1fa;
+  --color-royal-100: #e6e4f5;
+  --color-royal-200: #d2cdec;
+  --color-royal-300: #b3aade;
+  --color-royal-400: #9184cd;
+  --color-royal-500: #7864bd;
+  --color-royal-600: #6950ab;
+  --color-royal-700: #5b4394;
+  --color-royal-800: #4c397a;
+  --color-royal-900: #2e2152;
+  --color-royal-950: #1e1536;
+
+  /* Gold — accents */
+  --color-gold-100: #fbf3d9;
+  --color-gold-200: #f6e5ab;
+  --color-gold-300: #f0d173;
+  --color-gold-400: #e9ba43;
+  --color-gold-500: #d4a017;
+  --color-gold-600: #b98110;
+  --color-gold-700: #945e11;
+
+  /* Warm cream backgrounds */
+  --color-cream-50: #fdfaf4;
+  --color-cream-100: #faf4e8;
+  --color-cream-200: #f4e8d2;
+
+  --font-display: var(--font-fraunces), ui-serif, Georgia, serif;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+
+  --shadow-warm: 0 10px 32px -8px rgb(120 67 20 / 0.18);
+  --shadow-warm-lg: 0 24px 60px -16px rgb(120 67 20 / 0.28);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-cream-50);
+  color: var(--color-royal-950);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--color-flame-200);
+  color: var(--color-royal-950);
+}
+
+/* Sanskrit transliteration (IAST) */
+.verse-sanskrit {
+  font-family: var(--font-display);
+  font-style: italic;
+  letter-spacing: 0.01em;
+}

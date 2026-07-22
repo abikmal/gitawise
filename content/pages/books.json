@@ -1,0 +1,34 @@
+{
+  "path": "/books",
+  "title": "Books",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Krishna Is Everywhere"
+    },
+    {
+      "type": "paragraph",
+      "text": "Order Now"
+    },
+    {
+      "type": "paragraph",
+      "text": "Customer Reviews"
+    },
+    {
+      "type": "paragraph",
+      "text": "⭐⭐⭐⭐⭐ Divine Presence in daily life"
+    },
+    {
+      "type": "paragraph",
+      "text": "A big THANK YOU to GitaWise for helping us understand that Lord Krishna is not just in our thoughts and prayers but is also present in every part of the material world, from the smallest flower to the grandest mountain, from the sun to the very creator of the universe. The book beautifully captures these divine manifestations through clear illustrations, making it easier for children to remember HIM, connect with HIM, and recognize his presence in their daily lives."
+    },
+    {
+      "type": "paragraph",
+      "text": "⭐⭐⭐⭐⭐ Great book for kids"
+    },
+    {
+      "type": "paragraph",
+      "text": "This book has selected verses from Bhagwatgita with beautiful illustrations and activities for kids to have a deeper understanding of the verses. Author has done an excellent job coming up with activities so that kids can have fun while learning about Krishna. This is perfect for kids who is starting to learn verses or who already know them but want to understand more."
+    }
+  ]
+}

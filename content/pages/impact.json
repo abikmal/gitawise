@@ -1,0 +1,19 @@
+{
+  "path": "/impact",
+  "title": "Impact",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Impact"
+    },
+    {
+      "type": "paragraph",
+      "text": "2022 - 23 Beneficiaries"
+    },
+    {
+      "type": "paragraph",
+      "text": "2023 - 24 Beneficiaries"
+    }
+  ]
+}
