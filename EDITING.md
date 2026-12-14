@@ -67,8 +67,8 @@ Example: one card in a list
 
 ## 4. YouTube and Instagram
 
-- **YouTube** updates by itself. The newest videos from the GitaWise channel appear on the Home and Events pages within about an hour of uploading. To show more or fewer, change `count:` in the `youtube` section of `home.yaml` or `events.yaml`.
-- **Instagram** shows the posts you choose. On Instagram, open a post, tap **⋯ → Copy link**, and paste it under `posts:` in the `instagram` section of `events.yaml`, one per line starting with `- `. Newest first is best; three or six posts fill the rows neatly.
+- **YouTube** updates by itself. The newest videos from the GitaWise channel appear on the Home and About Us pages within about an hour of uploading. To show more or fewer, change `count:` in the `youtube` section of `home.yaml` or `about.yaml`.
+- **Instagram** shows the posts you choose. On Instagram, open a post, tap **⋯ → Copy link**, and paste it under `posts:` in the `instagram` section of `about.yaml`, one per line starting with `- `. Newest first is best; three or six posts fill the rows neatly.
 
 ---
 

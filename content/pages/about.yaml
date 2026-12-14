@@ -67,3 +67,20 @@ sections:
       - { value: "—", label: Community Initiatives }
       - { value: "—", label: Volunteer Service }
       - { value: "—", label: Giving Back }
+
+  - type: youtube
+    eyebrow: Watch
+    title: Latest from our YouTube channel
+    text: New videos appear here automatically.
+    count: 6
+
+  - type: instagram
+    background: soft
+    eyebrow: "@gitawiselearnrise"
+    title: On Instagram
+    text: Moments from our classes, celebrations and pilgrimages.
+    # Paste links to the Instagram posts you want to show (newest first).
+    posts:
+      - https://www.instagram.com/reel/Dg6NSy9I2oc/
+      - https://www.instagram.com/reel/DgyKDdwzZTD/
+      - https://www.instagram.com/reel/DgtFOdiAkjE/
