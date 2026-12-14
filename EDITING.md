@@ -65,7 +65,14 @@ Example: one card in a list
 
 ---
 
-## 4. Site-wide settings (`content/site.yaml`)
+## 4. YouTube and Instagram
+
+- **YouTube** updates by itself. The newest videos from the GitaWise channel appear on the Home and Events pages within about an hour of uploading. To show more or fewer, change `count:` in the `youtube` section of `home.yaml` or `events.yaml`.
+- **Instagram** shows the posts you choose. On Instagram, open a post, tap **⋯ → Copy link**, and paste it under `posts:` in the `instagram` section of `events.yaml`, one per line starting with `- `. Newest first is best; three or six posts fill the rows neatly.
+
+---
+
+## 5. Site-wide settings (`content/site.yaml`)
 
 - **Menu and footer links**: the `menu:` and `footer:` lists.
 - **Social links**: Instagram, YouTube, Facebook.
@@ -75,7 +82,7 @@ Example: one card in a list
 
 ---
 
-## 5. Going live
+## 6. Going live
 
 When the team is happy with staging, a site admin opens a pull request from `staging` into `main` on GitHub and merges it. The live site updates in about a minute.
 
