@@ -1,73 +1,106 @@
-@import "tailwindcss";
+/* GitaWise styles, ported from the design prototype.
+   Theme colors (--navy, --accent, --cream, --sky) come from content/site.yaml. */
+:root{--ink:#153951;--navy:#103b60;--accent:#d18a29;--soft:#f6f8f6;--cream:#fffaf0;--line:#e0e9eb;--sky:#eaf6fb;--muted:#5a6f7a}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);font:16px/1.6 'Segoe UI',system-ui,-apple-system,Arial,sans-serif;color:var(--ink)}
+h1,h2,h3,.h1{font-family:Georgia,'Times New Roman',serif;line-height:1.18}
+h1,.h1{font-size:clamp(2.5rem,5vw,4.7rem);margin:8px 0 20px;font-weight:700}
+h2{font-size:clamp(1.9rem,3vw,2.7rem);margin:0 0 12px}
+h3{font-size:1.4rem;margin:12px 0 8px}
+p{margin:0 0 15px}
+a{color:inherit}
+.wrap{width:min(1180px,calc(100% - 42px));margin:auto}
 
-@theme {
-  /* ---- GitaWise palette: warm spiritual ---- */
-  /* Saffron / flame — primary (site's heritage orange #ef7f07 family) */
-  --color-flame-50: #fef7ee;
-  --color-flame-100: #fdecd7;
-  --color-flame-200: #fad5ae;
-  --color-flame-300: #f6b77b;
-  --color-flame-400: #f19045;
-  --color-flame-500: #ed7420;
-  --color-flame-600: #de5a16;
-  --color-flame-700: #b84314;
-  --color-flame-800: #933618;
-  --color-flame-900: #762f16;
-  --color-flame-950: #401509;
+/* Header */
+.header{position:sticky;top:0;z-index:10;background:#fffdf8f5;box-shadow:0 3px 16px #113a5a15;backdrop-filter:blur(10px)}
+.head-inner{display:flex;align-items:center;justify-content:space-between;min-height:84px;gap:18px}
+.logo{width:175px;height:auto;max-height:74px;object-fit:contain;display:block}
+.nav{display:flex;gap:6px;align-items:center}
+.nav a{border-radius:9px;padding:11px 13px;font-size:14px;color:var(--ink);font-weight:700;text-decoration:none}
+.nav a:hover{background:#0000000a}
+.nav a.active{background:var(--sky);color:var(--navy)}
+.nav a.register{background:var(--accent);color:#fff;border-radius:28px;padding:11px 20px}
+.hamburger{display:none;background:transparent;border:0;font-size:27px;color:var(--navy);cursor:pointer}
 
-  /* Deep royal indigo — text & dark sections */
-  --color-royal-50: #f2f1fa;
-  --color-royal-100: #e6e4f5;
-  --color-royal-200: #d2cdec;
-  --color-royal-300: #b3aade;
-  --color-royal-400: #9184cd;
-  --color-royal-500: #7864bd;
-  --color-royal-600: #6950ab;
-  --color-royal-700: #5b4394;
-  --color-royal-800: #4c397a;
-  --color-royal-900: #2e2152;
-  --color-royal-950: #1e1536;
+.eyebrow{font-size:12px;letter-spacing:2.5px;font-weight:800;text-transform:uppercase;color:#a76b22}
+.btn{display:inline-block;border:0;background:var(--accent);border-radius:30px;color:#fff;padding:12px 23px;font-weight:700;text-decoration:none;cursor:pointer;font:inherit;font-weight:700}
+.btn.alt{background:transparent;border:1.5px solid var(--navy);color:var(--navy)}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
 
-  /* Gold — accents */
-  --color-gold-100: #fbf3d9;
-  --color-gold-200: #f6e5ab;
-  --color-gold-300: #f0d173;
-  --color-gold-400: #e9ba43;
-  --color-gold-500: #d4a017;
-  --color-gold-600: #b98110;
-  --color-gold-700: #945e11;
+/* Photos fill their box */
+.photo{position:relative;overflow:hidden;width:100%}
+.photo img{object-fit:cover}
 
-  /* Warm cream backgrounds */
-  --color-cream-50: #fdfaf4;
-  --color-cream-100: #faf4e8;
-  --color-cream-200: #f4e8d2;
+/* Hero */
+.hero{background:linear-gradient(120deg,#e6f5fc,#fff9e7 65%,#e6f4e8);padding:55px 0}
+.hero-inner{display:grid;grid-template-columns:1.08fr 1fr;align-items:center;gap:55px;min-height:370px}
+.hero p{font-size:18px;color:#4b6674}
+.hero-img{height:375px;border-radius:38% 25% 32% 18%;box-shadow:0 18px 42px #173b5128}
 
-  --font-display: var(--font-fraunces), ui-serif, Georgia, serif;
-  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+/* Sections */
+.section{padding:72px 0}
+.section.soft{background:#edf7fa}
+.section.warm{background:#fff5e4}
+.center{text-align:center;max-width:760px;margin:0 auto 36px}
+.muted{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:23px}
+.grid.four{grid-template-columns:repeat(4,1fr)}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 8px 25px #173b5110;transition:transform .2s}
+.card:hover{transform:translateY(-4px)}
+.card-img{height:190px}
+.card-body{padding:22px}
+.card p{color:var(--muted);font-size:14px}
+.card.book{text-align:center;padding-bottom:22px}
+.book-cover{height:235px;width:75%;margin:25px auto 0;border-radius:5px;box-shadow:8px 12px 18px #1236}
+.info-card{padding:25px;margin:24px 0}
+.link{font-weight:800;color:#14638a;text-decoration:none}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
+.split.top{align-items:start}
+.split-img{height:345px;border-radius:24px}
+.badge{display:inline-block;background:#f7e3b9;padding:5px 10px;border-radius:14px;font-size:12px;font-weight:700}
+.statrow{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;text-align:center}
+.stat{padding:25px;border-radius:18px;background:#fff}
+.stat strong{display:block;font:700 29px Georgia,serif;color:var(--navy)}
+.stat span{font-size:14px;color:var(--muted)}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.gallery-img{height:210px;border-radius:15px}
 
-  --shadow-warm: 0 10px 32px -8px rgb(120 67 20 / 0.18);
-  --shadow-warm-lg: 0 24px 60px -16px rgb(120 67 20 / 0.28);
+/* Form */
+.form{background:#fff;padding:32px;border-radius:18px;box-shadow:0 10px 28px #143b5218}
+.form label{display:block;font-weight:700;margin:12px 0 6px}
+.form input,.form select,.form textarea{width:100%;padding:12px;border:1px solid #adc3cf;border-radius:9px;font:inherit}
+.form textarea{min-height:130px}
+.form .btn{margin-top:18px}
+.form .notice{margin-top:15px}
+
+/* Footer */
+.footer{background:#0b304e;color:#fff;padding:40px 0}
+.footer-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+.footer a{margin-right:17px;color:#e6f5ff}
+.footer img{width:150px;height:auto}
+.notice{font-size:13px;color:#667c88;padding:13px 17px;background:#f0f6f8;border-radius:10px}
+.notice p{margin:0}
+
+/* Theme preview */
+.theme{display:flex;gap:9px;align-items:center;justify-content:flex-end;padding:7px 0;font-size:12px}
+.swatch{width:23px;height:23px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px #bbc;cursor:pointer}
+
+@media(max-width:850px){
+  .nav{display:none;position:absolute;top:80px;left:0;right:0;background:#fffdf8;padding:15px;flex-direction:column;align-items:stretch;box-shadow:0 15px 22px #1233}
+  .nav.open{display:flex}
+  .hamburger{display:block}
+  .hero-inner,.split{grid-template-columns:1fr}
+  .hero-img{height:300px}
+  .grid,.grid.four{grid-template-columns:repeat(2,1fr)}
+  .hero{padding:35px 0}
+  .section{padding:50px 0}
 }
-
-html {
-  scroll-behavior: smooth;
-}
-
-body {
-  background-color: var(--color-cream-50);
-  color: var(--color-royal-950);
-  font-family: var(--font-sans);
-  -webkit-font-smoothing: antialiased;
-}
-
-::selection {
-  background: var(--color-flame-200);
-  color: var(--color-royal-950);
-}
-
-/* Sanskrit transliteration (IAST) */
-.verse-sanskrit {
-  font-family: var(--font-display);
-  font-style: italic;
-  letter-spacing: 0.01em;
+@media(max-width:550px){
+  .grid,.grid.four,.statrow,.gallery{grid-template-columns:1fr}
+  .gallery-img{height:230px}
+  .logo{width:138px}
+  .wrap{width:calc(100% - 30px)}
+  .hero-img{height:250px}
+  .form{padding:20px}
 }

@@ -1,177 +1,109 @@
 import fs from "node:fs";
 import path from "node:path";
+import { parse } from "yaml";
 
-export type Block =
-  | { type: "heading"; level?: number; text: string }
-  | { type: "paragraph"; text: string }
-  | { type: "listItem"; text: string }
-  | { type: "image"; src: string; local: string | null; alt: string }
-  | { type: "youtube"; id: string }
-  | { type: "gform"; src: string }
-  | { type: "gcal"; src: string }
-  | { type: "drive-embed"; src: string }
-  | { type: "link"; href: string; text: string };
-
-export type PageContent = {
-  path: string;
-  title: string;
-  blocks: Block[];
-};
-
-const CONTENT_DIR = path.join(process.cwd(), "content", "pages");
-
-/** Load scraped page content by its site path, e.g. "vaishnava-bhajans/sikshastakam". */
-export function loadPage(sitePath: string): PageContent | null {
-  const file = path.join(CONTENT_DIR, `${sitePath.replaceAll("/", "__")}.json`);
-  if (!fs.existsSync(file)) return null;
-  return JSON.parse(fs.readFileSync(file, "utf8")) as PageContent;
-}
-
-export function pageImages(page: PageContent): { src: string; alt: string }[] {
-  return page.blocks
-    .filter((b): b is Extract<Block, { type: "image" }> => b.type === "image")
-    .filter((b) => b.local)
-    .map((b) => ({ src: b.local!, alt: b.alt || page.title }));
-}
-
-export function pageYouTubeIds(page: PageContent): string[] {
-  return [
-    ...new Set(
-      page.blocks
-        .filter((b): b is Extract<Block, { type: "youtube" }> => b.type === "youtube")
-        .map((b) => b.id)
-    ),
-  ];
-}
-
-/* ---------------- Gita chapter parsing ---------------- */
-
-export type Verse = {
-  ref: string; // e.g. "1.1" or "1.16-18"
-  sanskrit: string;
-  translation: string;
-};
-
-const VERSE_REF = /^\d{1,3}\.\d{1,3}(\s*-\s*\d{1,3})?$/;
-
-/**
- * Heuristic: IAST transliteration has dense diacritics and no common English
- * words, while translations may still contain names like "Kṛṣṇa".
+/*
+ * Reads the editable content in /content.
+ * Every page is one YAML file in content/pages. The file name is the page
+ * address: content/pages/events.yaml -> /events, home.yaml -> /
  */
-const ENGLISH_WORDS =
-  /\b(the|of|and|to|is|are|was|said|not|this|that|my|you|who|by|for|all|his|her|their|in|with)\b/gi;
 
-function looksSanskrit(text: string): boolean {
-  const diacritics = (text.match(/[āīūṛṝḷḹṁṃḥṅñṭḍṇśṣ]/g) || []).length;
-  const english = (text.match(ENGLISH_WORDS) || []).length;
-  return diacritics >= 2 && english <= 1;
-}
+const CONTENT_DIR = path.join(process.cwd(), "content");
+const PAGES_DIR = path.join(CONTENT_DIR, "pages");
 
-export function parseChapterVerses(page: PageContent): {
-  intro: string[];
-  verses: Verse[];
-} {
-  const texts = page.blocks
-    .filter(
-      (b): b is Extract<Block, { type: "paragraph" | "heading" }> =>
-        b.type === "paragraph" || b.type === "heading"
-    )
-    .map((b) => b.text.trim())
-    .filter(Boolean);
+export type Link = { label: string; link: string; style?: "outline" };
 
-  const verses: Verse[] = [];
-  const intro: string[] = [];
-  let i = 0;
-  while (i < texts.length) {
-    const t = texts[i];
-    if (VERSE_REF.test(t)) {
-      const ref = t.replace(/\s+/g, "");
-      const parts: { sanskrit: string[]; translation: string[] } = {
-        sanskrit: [],
-        translation: [],
-      };
-      i++;
-      while (i < texts.length && !VERSE_REF.test(texts[i])) {
-        if (looksSanskrit(texts[i])) parts.sanskrit.push(texts[i]);
-        else parts.translation.push(texts[i]);
-        i++;
-      }
-      verses.push({
-        ref,
-        sanskrit: parts.sanskrit.join("\n"),
-        translation: parts.translation.join(" "),
-      });
-    } else {
-      if (verses.length === 0) intro.push(t);
-      i++;
-    }
-  }
-  return { intro, verses };
-}
+export type SiteSettings = {
+  name: string;
+  tagline?: string;
+  description?: string;
+  logo: string;
+  theme?: ThemeName;
+  showThemePicker?: boolean;
+  showDraftNotice?: boolean;
+  draftNotice?: string;
+  menu: Link[];
+  menuButton?: Link;
+  footer?: { links?: Link[]; text?: string };
+  social?: { instagram?: string; facebook?: string; youtube?: string };
+  contactEmail?: string;
+};
 
-/* ---------------- Bhajan parsing ---------------- */
+type Base = {
+  id?: string;
+  background?: "white" | "soft" | "warm";
+  eyebrow?: string;
+  title?: string;
+  text?: string;
+};
 
-export type BhajanMeta = { label: string; value: string }[];
-
-export function parseBhajan(page: PageContent): {
+export type CardItem = {
+  image?: string;
+  badge?: string;
   title: string;
-  meta: BhajanMeta;
-  youtubeIds: string[];
-  sections: { heading: string | null; stanzas: { marker: string | null; lines: string[] }[] }[];
-} {
-  const meta: BhajanMeta = [];
-  const youtubeIds = pageYouTubeIds(page);
-  let title = page.title;
+  text?: string;
+  button?: Link;
+};
 
-  type Stanza = { marker: string | null; lines: string[] };
-  const sections: { heading: string | null; stanzas: Stanza[] }[] = [];
-  let current: { heading: string | null; stanzas: Stanza[] } | null = null;
-  let stanza: Stanza | null = null;
+export type Section =
+  | (Base & { type: "hero"; image?: string; button?: Link })
+  | (Base & {
+      type: "cards";
+      columns?: 3 | 4;
+      style?: "book";
+      items: CardItem[];
+    })
+  | (Base & {
+      type: "split";
+      image?: string;
+      imageSide?: "left" | "right";
+      button?: Link;
+    })
+  | (Base & { type: "stats"; items: { value: string; label: string }[] })
+  | (Base & { type: "gallery"; images: { image: string; alt?: string }[] })
+  | (Base & { type: "banner"; button?: Link })
+  | (Base & { type: "social"; image?: string })
+  | (Base & {
+      type: "contact";
+      cardTitle?: string;
+      cardText?: string;
+      image?: string;
+      topics?: string[];
+    });
 
-  const META_RE = /^(Song Name|Official Name|Author|Book Name|Language)\s*:\s*(.+)$/i;
-  const MARKER_RE = /^\(?\s*(\d{1,2}|refrain|chorus)\s*\)?$/i;
-  const SECTION_RE = /^(LYRICS|TRANSLATION|WORD FOR WORD|PURPORT|MEANING)S?\s*:?$/i;
+export type Page = { slug: string; title: string; description?: string; sections: Section[] };
 
-  const pushStanza = () => {
-    if (stanza && stanza.lines.length) {
-      if (!current) current = { heading: null, stanzas: [] };
-      current.stanzas.push(stanza);
-    }
-    stanza = null;
-  };
-  const pushSection = () => {
-    pushStanza();
-    if (current && (current.stanzas.length || current.heading)) sections.push(current);
-    current = null;
-  };
+import { themes, type ThemeName } from "./themes";
+export { themes, type ThemeName };
 
-  for (const b of page.blocks) {
-    if (b.type !== "paragraph" && b.type !== "heading") continue;
-    const text = b.text.trim();
-    if (!text) continue;
-    if (b.type === "heading" && !SECTION_RE.test(text)) {
-      title = text;
-      continue;
-    }
-    const m = text.match(META_RE);
-    if (m) {
-      meta.push({ label: m[1], value: m[2] });
-      continue;
-    }
-    if (SECTION_RE.test(text)) {
-      pushSection();
-      current = { heading: text.replace(/:$/, ""), stanzas: [] };
-      continue;
-    }
-    if (MARKER_RE.test(text)) {
-      pushStanza();
-      stanza = { marker: text.replace(/[()]/g, "").trim(), lines: [] };
-      continue;
-    }
-    if (!stanza) stanza = { marker: null, lines: [] };
-    stanza.lines.push(text);
+function readYaml<T>(file: string): T {
+  const raw = fs.readFileSync(file, "utf8");
+  try {
+    return parse(raw) as T;
+  } catch (err) {
+    // Make YAML typos easy to find in the Vercel build log.
+    throw new Error(`Could not read ${path.relative(process.cwd(), file)}: ${(err as Error).message}`);
   }
-  pushSection();
+}
 
-  return { title, meta, youtubeIds, sections };
+export function getSite(): SiteSettings {
+  return readYaml<SiteSettings>(path.join(CONTENT_DIR, "site.yaml"));
+}
+
+export function getPageSlugs(): string[] {
+  return fs
+    .readdirSync(PAGES_DIR)
+    .filter((f) => f.endsWith(".yaml") || f.endsWith(".yml"))
+    .map((f) => f.replace(/\.ya?ml$/, ""));
+}
+
+export function getPage(slug: string): Page | null {
+  for (const ext of [".yaml", ".yml"]) {
+    const file = path.join(PAGES_DIR, slug + ext);
+    if (fs.existsSync(file)) {
+      const data = readYaml<Omit<Page, "slug">>(file);
+      return { slug, ...data, sections: data.sections ?? [] };
+    }
+  }
+  return null;
 }

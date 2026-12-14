@@ -1,0 +1,82 @@
+title: GitaWise Clubs
+description: KALA youth clubs — art, music, language and STEM, grounded in Bhagavad-gita values.
+
+sections:
+  - type: hero
+    eyebrow: GitaWise Youth Clubs
+    title: |-
+      Creativity Meets
+      Character.
+    text: >-
+      Enriching and expanding student life through GitaWise wisdom. Explore
+      talents, build skills, and grow through GitaWise values with the KALA clubs.
+    image: /images/performances-collage.jpg
+    button: { label: Find your KALA Club, link: "#membership" }
+
+  - type: cards
+    eyebrow: The KALA Framework
+    title: Four ways to discover, create, express & explore
+    text: KALA brings the teachings of the Bhagavad Gita into student life through creativity, everyday practice, and community.
+    columns: 4
+    items:
+      - image: /images/altar-decoration.jpg
+        title: Kalā · Art & Creativity
+        text: DIY crafts, festival decorations, painting and drawing, and creative workshops.
+        button: { label: Join a KALA Club, link: "#membership" }
+      - image: /images/annual-day-stage.jpg
+        title: Ālāpa · Music & Expression
+        text: Bhajans, singing sessions, rhythm and instruments, and an end-of-year performance piece.
+        button: { label: Join a KALA Club, link: "#membership" }
+      - image: /images/annual-day-drama.jpg
+        title: Lipi · Language & Literature
+        text: Literary games, creative writing, poetry and Sanskrit, storytelling, discussions, and debates.
+        button: { label: Join a KALA Club, link: "#membership" }
+      - image: /images/class-kids.jpg
+        title: Anveṣaṇā · STEM, Robotics & Exploration
+        text: Problem solving, innovation projects, and Vedic math.
+        button: { label: Join a KALA Club, link: "#membership" }
+
+  - type: cards
+    background: soft
+    eyebrow: Purpose & Direction
+    title: Gita wisdom in everyday life
+    text: A platform for students to explore their talents and put their values into practice.
+    items:
+      - title: Creative Expression
+        text: Integrate Bhagavad Gita teachings into each student's choice of creative expression.
+      - title: Theory to Practice
+        text: Move from understanding teachings to applying them in everyday life.
+      - title: Open, Supportive Community
+        text: A fun, safe, informal space where students with shared values can exchange ideas freely and openly.
+
+  - type: split
+    image: /images/annual-day-cast.jpg
+    imageSide: left
+    eyebrow: How KALA Clubs Work
+    title: Explore. Lead. Serve. Grow.
+    text: |-
+      **Guidance:** Experienced club subject matter experts (SMEs) support students.
+
+      **Leadership:** High school and middle school student leads help guide club activities.
+
+      **Service:** Volunteer-hour opportunities for student leads and club SMEs.
+
+      **Age groups:** Age-appropriate activities for elementary, middle, and high school students.
+
+      **When:** Clubs meet on the **last Sunday of each month**.
+
+  - type: banner
+    background: warm
+    eyebrow: Looking Ahead
+    title: Student-Led, Student-Run Clubs by 2028
+    text: We are laying the foundation today for clubs that students fully lead and run.
+
+  - type: banner
+    id: membership
+    background: soft
+    eyebrow: Club Membership
+    title: Find your KALA Club
+    text: >-
+      Explore the clubs, choose the one that interests you, and complete the
+      membership form. **Every student must select at least one KALA Club.**
+    button: { label: Complete Membership Form, link: "https://forms.gle/ogYs8ZmF4wrytjsA8" }

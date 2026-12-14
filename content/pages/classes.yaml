@@ -1,0 +1,63 @@
+title: Classes
+description: Spiritual learning for every stage of life — classes for kids, middle school, high school and adults.
+
+sections:
+  - type: hero
+    eyebrow: Programs for every age
+    title: |-
+      Spiritual Learning for
+      Every Stage of Life.
+    text: >-
+      Every stage of life brings new questions, opportunities, and
+      responsibilities. Our programs create space for children, teenagers, and
+      adults to explore spiritual wisdom in ways that are relevant to their lives.
+    image: /images/class-kids.jpg
+    button: { label: Contact About Classes, link: /contact }
+
+  - type: cards
+    columns: 4
+    title: Choose your learning path
+    text: Discover a welcoming learning path for every stage of life, from early childhood through adulthood.
+    items:
+      - image: /images/class-kids.jpg
+        title: Chaitanya — Kids
+        text: Young learners explore the teachings of Lord Krishna through inspiring stories, devotional songs, creative activities, and lessons in kindness, gratitude, and confidence.
+        button: { label: Ask About Classes, link: /contact }
+      - image: /images/annual-day-drama.jpg
+        title: Middle School
+        text: Middle school students explore values, decision-making, friendship, and responsibility through guided discussions, recitation, and collaborative activities.
+        button: { label: Ask About Classes, link: /contact }
+      - image: /images/annual-day-cast.jpg
+        title: High School
+        text: High school students reflect on identity, purpose, relationships, responsibility, and leadership through the practical wisdom of the Bhagavad-gita.
+        button: { label: Ask About Classes, link: /contact }
+      - image: /images/annual-day-group.jpg
+        title: Adult Classes
+        text: Adults explore the deeper teachings of the Bhagavad-gita through guided study, discussion, reflection, and practical application in everyday life.
+        button: { label: Ask About Classes, link: /contact }
+
+  - type: split
+    background: soft
+    image: /images/annual-day-group.jpg
+    imageSide: right
+    eyebrow: For adults
+    title: Make space for deeper reflection
+    text: |-
+      Spiritual learning is a lifelong journey. Adult sessions create space to study scripture, ask meaningful questions, reflect on personal responsibilities, and connect timeless teachings with modern life.
+
+      _Specific session formats, teacher details, and schedules will be confirmed before publication._
+    button: { label: Ask About Adult Classes, link: /contact }
+
+  - type: cards
+    title: Schedules & Registration
+    text: Find the practical information you need to begin learning with GitaWise.
+    items:
+      - title: Class Timings
+        text: We will publish confirmed dates, locations, participation details, and registration links here as they become available.
+        button: { label: Request information, link: /contact }
+      - title: Academic Calendar
+        text: We will publish confirmed dates, locations, participation details, and registration links here as they become available.
+        button: { label: Request information, link: /contact }
+      - title: Registration Information
+        text: We will publish confirmed dates, locations, participation details, and registration links here as they become available.
+        button: { label: Request information, link: /contact }

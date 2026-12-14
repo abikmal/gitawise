@@ -1,0 +1,60 @@
+title: Home
+description: Timeless wisdom. Meaningful lives. Bhagavad-gita classes and community for every generation.
+
+sections:
+  - type: hero
+    eyebrow: GitaWise · Learn and Rise
+    title: |-
+      Timeless wisdom.
+      Meaningful lives.
+    text: >-
+      Discover the wisdom of the Bhagavad-gita and the teachings of Lord Krishna
+      through engaging classes, meaningful conversations, and a welcoming
+      spiritual community for children, teenagers, parents, and adults.
+    image: /images/hero-krishna.jpg
+    button:
+      label: Explore Classes
+      link: /classes
+
+  - type: cards
+    eyebrow: A place for every generation
+    title: Learn, Reflect, Connect
+    text: Different ages. Shared values. One community.
+    items:
+      - image: /images/class-kids.jpg
+        title: Children & Teens
+        text: Age-appropriate spiritual learning, values, and engaging activities.
+        button: { label: Explore Classes, link: /classes }
+      - image: /images/annual-day-group.jpg
+        title: Adults & Families
+        text: Opportunities for thoughtful study, reflection, and community connection.
+        button: { label: Adult Learning, link: /classes }
+      - image: /images/krishna-sunset.jpg
+        title: Spiritual Resources
+        text: Verses, bhajans, books, and short articles for continued learning.
+        button: { label: Start Learning, link: /learn }
+
+  - type: split
+    background: soft
+    image: /images/annual-day-cast.jpg
+    imageSide: left
+    eyebrow: Life at GitaWise
+    title: Wisdom comes alive in community
+    text: >-
+      At GitaWise, spiritual wisdom is something we learn and live. Classes,
+      cultural celebrations, shared learning, and service bring children,
+      teenagers, adults, and families together to grow in wisdom, compassion,
+      and community.
+    button: { label: See Events, link: /events }
+
+  - type: split
+    background: warm
+    image: /images/altar-decoration.jpg
+    imageSide: right
+    eyebrow: Continue the journey
+    title: Read, listen, and reflect
+    text: >-
+      Continue your spiritual journey through the 18 chapters of the
+      Bhagavad-gita, 108 important verses, Vaishnava bhajans, spiritual books,
+      and thoughtful articles that connect timeless wisdom with everyday life.
+    button: { label: Visit Learning Center, link: /learn, style: outline }

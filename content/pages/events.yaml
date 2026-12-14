@@ -1,0 +1,50 @@
+title: Events
+description: Celebrate, connect and grow — GitaWise community events and celebrations.
+
+sections:
+  - type: hero
+    eyebrow: GitaWise Community
+    title: |-
+      Celebrate, Connect,
+      and Grow.
+    text: >-
+      Our events bring the GitaWise community together to celebrate spiritual
+      traditions, share learning, and create joyful memories through student
+      presentations, devotional programs, and community gatherings.
+    image: /images/annual-day-drama.jpg
+    button: { label: Contact About Events, link: /contact }
+
+  - type: cards
+    title: Upcoming Events
+    text: Join us for devotional celebrations, learning activities, student presentations, and opportunities to connect. Event dates will be published once confirmed.
+    items:
+      - image: /images/altar-decoration.jpg
+        title: Celebration Event
+        text: An opportunity to celebrate, learn, and connect with the GitaWise community. Date, location, and program details to be confirmed.
+        button: { label: Ask for Details, link: /contact }
+      - image: /images/picnic-lunch.jpg
+        title: Community Gathering
+        text: An opportunity to celebrate, learn, and connect with the GitaWise community. Date, location, and program details to be confirmed.
+        button: { label: Ask for Details, link: /contact }
+      - image: /images/class-kids.jpg
+        title: Learning Activity
+        text: An opportunity to celebrate, learn, and connect with the GitaWise community. Date, location, and program details to be confirmed.
+        button: { label: Ask for Details, link: /contact }
+
+  - type: gallery
+    background: soft
+    title: Moments from Our Community
+    text: Explore the joy of learning and celebrating together.
+    images:
+      - { image: /images/annual-day-finale.jpg, alt: Annual Day finale on stage }
+      - { image: /images/annual-day-cast.jpg, alt: Students in costume at Annual Day }
+      - { image: /images/annual-day-stage.jpg, alt: Annual Day stage performance }
+      - { image: /images/picnic-lunch.jpg, alt: Families at the summer picnic }
+      - { image: /images/annual-day-drama.jpg, alt: Annual Day drama }
+      - { image: /images/altar-decoration.jpg, alt: Altar decorations for the bhajan concert }
+
+  - type: social
+    background: warm
+    title: Follow Life at GitaWise
+    text: Stay connected with GitaWise through our official social channels for updates, celebrations, and community moments.
+    image: /images/picnic-games.jpg

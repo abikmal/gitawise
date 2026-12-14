@@ -1,0 +1,71 @@
+title: Learn
+description: The GitaWise Learning Center — Bhagavad-gita chapters, 108 verses, bhajans, books and reflections.
+
+sections:
+  - type: hero
+    eyebrow: The Learning Center
+    title: |-
+      A Journey of Learning
+      and Discovery.
+    text: >-
+      Continue your spiritual journey beyond the classroom. Explore the
+      Bhagavad-gita, sacred verses, devotional music, spiritual books, and
+      practical reflections for curious beginners and lifelong learners.
+    image: /images/hero-krishna.jpg
+    button: { label: Explore Resources, link: "#resources" }
+
+  - type: cards
+    id: resources
+    title: Explore spiritual resources
+    text: Explore resources for personal study, family learning, recitation, devotion, and reflection at your own pace.
+    items:
+      - image: /images/krishna-sunset.jpg
+        title: Bhagavad-gita — 18 Chapters
+        text: Discover the teachings of Lord Krishna across all 18 chapters, with chapter summaries, reflections, and supporting study resources.
+        button: { label: View Collection, link: /learn }
+      - image: /images/hero-krishna.jpg
+        title: 108 Important Verses
+        text: Learn and reflect on 108 selected verses through recitation, meaning, and practical guidance for daily life.
+        button: { label: View Collection, link: /learn }
+      - image: /images/annual-day-stage.jpg
+        title: Vaishnava Bhajans
+        text: Experience the joy of devotion through Vaishnava bhajans, lyrics, and recordings that inspire remembrance of Lord Krishna.
+        button: { label: View Collection, link: /learn }
+
+  - type: cards
+    background: soft
+    style: book
+    eyebrow: Published works
+    title: Spiritual Books
+    text: >-
+      Discover books that deepen your understanding of the Bhagavad-gita,
+      devotional traditions, and spiritual living. Each approved listing will
+      include a cover, author, description, and purchasing link.
+    items:
+      - image: /images/krishna-sunset.jpg
+        title: Book Title 1
+        text: Author name · A short description explaining the book's central teachings and who may find it helpful.
+        badge: Amazon link to be added
+      - image: /images/hero-krishna.jpg
+        title: Book Title 2
+        text: Author name · A short description explaining the book's central teachings and who may find it helpful.
+        badge: Amazon link to be added
+      - image: /images/altar-decoration.jpg
+        title: Book Title 3
+        text: Author name · A short description explaining the book's central teachings and who may find it helpful.
+        badge: Amazon link to be added
+
+  - type: cards
+    eyebrow: Articles & Reflections
+    title: Spiritual Tidbits
+    text: Short, thoughtful reflections connecting spiritual teachings with real-life questions, choices, relationships, and personal growth.
+    items:
+      - image: /images/krishna-sunset.jpg
+        title: Sample Reflection One
+        text: A brief reflection on how timeless spiritual wisdom can guide our thoughts and actions each day. Full article and author details to follow.
+      - image: /images/picnic-games.jpg
+        title: Sample Reflection Two
+        text: A brief reflection on how timeless spiritual wisdom can guide our thoughts and actions each day. Full article and author details to follow.
+      - image: /images/hero-krishna.jpg
+        title: Sample Reflection Three
+        text: A brief reflection on how timeless spiritual wisdom can guide our thoughts and actions each day. Full article and author details to follow.

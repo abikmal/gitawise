@@ -1,0 +1,69 @@
+title: About Us
+description: Rooted in wisdom, growing together. Learn about GitaWise.
+
+sections:
+  - type: hero
+    eyebrow: About GitaWise
+    title: |-
+      Rooted in Wisdom.
+      Growing Together.
+    text: >-
+      At GitaWise, we believe spiritual wisdom is not just something to learn —
+      it is something to live. We create space for children, teenagers, and
+      adults to explore the teachings of Lord Krishna and grow together.
+    image: /images/annual-day-group.jpg
+    button: { label: Meet Our Programs, link: /classes }
+
+  - type: split
+    image: /images/hero-krishna.jpg
+    imageSide: left
+    eyebrow: Our story
+    title: Spiritual learning for everyday life
+    text: |-
+      The Bhagavad-gita offers guidance for making thoughtful choices, fulfilling responsibilities, and living with courage, compassion, and devotion. GitaWise brings these teachings into a welcoming environment where people of all ages can reflect, ask questions, and build meaningful connections.
+
+      _Our founding story and historical milestones will be added after they are reviewed by the GitaWise team._
+
+  - type: cards
+    background: soft
+    title: What guides us
+    text: Learn with curiosity, grow in character, build lasting connections, and put spiritual wisdom into action.
+    items:
+      - badge: "01"
+        title: Wisdom & Learning
+        text: Our approach brings the teachings of the Bhagavad-gita into daily life through study, reflection, devotion, kindness, and selfless service.
+      - badge: "02"
+        title: Compassion & Service
+        text: Our approach brings the teachings of the Bhagavad-gita into daily life through study, reflection, devotion, kindness, and selfless service.
+      - badge: "03"
+        title: Community & Belonging
+        text: Our approach brings the teachings of the Bhagavad-gita into daily life through study, reflection, devotion, kindness, and selfless service.
+
+  - type: cards
+    title: Teachers & Volunteers
+    text: >-
+      Our learning community is supported by teachers and volunteers who share a
+      commitment to spiritual study, thoughtful discussion, and service.
+      Individual profiles will be added after confirmation.
+    items:
+      - image: /images/class-kids.jpg
+        title: Teachers
+        text: Teacher or volunteer profile — name, role, and approved biography to be provided.
+      - image: /images/picnic-lunch.jpg
+        title: Volunteers
+        text: Teacher or volunteer profile — name, role, and approved biography to be provided.
+      - image: /images/annual-day-cast.jpg
+        title: Community Mentors
+        text: Teacher or volunteer profile — name, role, and approved biography to be provided.
+
+  - type: stats
+    background: warm
+    title: Our Community Impact
+    text: >-
+      We seek to make a positive difference through spiritual education, shared
+      celebrations, and opportunities to serve. Verified community highlights
+      will be added here.
+    items:
+      - { value: "—", label: Community Initiatives }
+      - { value: "—", label: Volunteer Service }
+      - { value: "—", label: Giving Back }

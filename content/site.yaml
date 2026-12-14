@@ -1,0 +1,70 @@
+# ------------------------------------------------------------------
+# Site-wide settings: name, logo, menu, footer and social links.
+# Edit the text after the colons. Keep the indentation (spaces) as is.
+# ------------------------------------------------------------------
+
+name: GitaWise
+tagline: Learn and Rise
+description: >-
+  Discover the wisdom of the Bhagavad-gita and the teachings of Lord Krishna
+  through classes, conversations and a welcoming spiritual community.
+logo: /images/logo.png
+
+# Color theme. Choose one of: blue, sage, maroon, purple, teal
+theme: blue
+
+# Show the "Preview colors" buttons at the top of every page.
+# Set to false once the team has picked a theme.
+showThemePicker: true
+
+# Show the yellow "draft" notice above the footer.
+showDraftNotice: true
+draftNotice: >-
+  **Design review draft:** Homepage copy is from the approved prototype. Other
+  pages contain working draft content; program details, dates, team profiles,
+  book listings and contact information still need confirmation.
+
+# Top menu. "link" is the page address (the file name in content/pages,
+# without .yaml). The home page is "/".
+menu:
+  - label: Home
+    link: /
+  - label: About Us
+    link: /about
+  - label: Classes
+    link: /classes
+  - label: GitaWise Clubs
+    link: /clubs
+  - label: Learn
+    link: /learn
+  - label: Events
+    link: /events
+  - label: Contact Us
+    link: /contact
+
+# The orange button at the end of the menu.
+menuButton:
+  label: Register / Inquire
+  link: /contact
+
+footer:
+  links:
+    - label: About
+      link: /about
+    - label: Classes
+      link: /classes
+    - label: Learn
+      link: /learn
+    - label: Events
+      link: /events
+    - label: Contact
+      link: /contact
+  text: GitaWise · Learn and Rise
+
+social:
+  instagram: https://www.instagram.com/gitawiselearnrise/
+  facebook: https://www.facebook.com/share/1FJXxbz196/?mibextid=wwXIfr
+  youtube: https://www.youtube.com/@GitaWise
+
+# Where the contact form sends messages (to confirm).
+contactEmail: ""

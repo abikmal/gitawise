@@ -1,0 +1,36 @@
+title: Contact Us
+description: Get in touch with GitaWise about classes, events, volunteering and more.
+
+sections:
+  - type: hero
+    eyebrow: Get in touch
+    title: |-
+      Begin Your Journey.
+      Connect with Us.
+    text: >-
+      Whether you are exploring classes for your child, seeking adult spiritual
+      learning, or interested in volunteering and community events, we would
+      love to connect with you.
+    image: /images/picnic-lunch.jpg
+    button: { label: Go to Form, link: "#contact-form" }
+
+  - type: contact
+    id: contact-form
+    eyebrow: Contact GitaWise
+    title: Start a conversation
+    text: >-
+      We welcome questions from parents, students, adult learners, volunteers,
+      and anyone interested in learning more about GitaWise. Tell us what you
+      would like to explore, and our team will follow up.
+    cardTitle: Community inquiries
+    cardText: Ask about children's and teen classes, adult study, registration, community events, volunteering, or spiritual learning resources.
+    image: /images/class-kids.jpg
+    topics:
+      - General Inquiry
+      - Children & Teen Classes
+      - Adult Classes
+      - Registration
+      - Events
+      - Spiritual Books
+      - Spiritual Tidbits
+      - Volunteering
