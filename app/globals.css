@@ -104,3 +104,17 @@ a{color:inherit}
   .hero-img{height:250px}
   .form{padding:20px}
 }
+
+/* YouTube and Instagram */
+.video-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:23px}
+.video-card{display:block;background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;text-decoration:none;box-shadow:0 8px 25px #173b5110;transition:transform .2s}
+.video-card:hover{transform:translateY(-4px)}
+.video-thumb{position:relative;aspect-ratio:16/9;background:#0b304e}
+.video-thumb img{object-fit:cover}
+.play{position:absolute;inset:0;margin:auto;width:58px;height:58px;border-radius:50%;background:#000a;color:#fff;display:grid;place-items:center;font-size:22px;padding-left:4px}
+.video-title{display:block;padding:16px 20px;font-weight:700;color:var(--ink);line-height:1.35}
+.insta-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:start}
+.insta-grid .instagram-media{min-width:0!important;width:100%!important;margin:0!important}
+.feed-more{margin-top:26px}
+@media(max-width:850px){.video-grid,.insta-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:550px){.video-grid,.insta-grid{grid-template-columns:1fr}}

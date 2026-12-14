@@ -58,3 +58,9 @@ sections:
       Bhagavad-gita, 108 important verses, Vaishnava bhajans, spiritual books,
       and thoughtful articles that connect timeless wisdom with everyday life.
     button: { label: Visit Learning Center, link: /learn, style: outline }
+
+  - type: youtube
+    eyebrow: Watch and learn
+    title: Latest videos
+    text: Temple visits, festivals and Krishna's pastime places, from the GitaWise YouTube channel.
+    count: 3

@@ -25,7 +25,7 @@ export type SiteSettings = {
   menu: Link[];
   menuButton?: Link;
   footer?: { links?: Link[]; text?: string };
-  social?: { instagram?: string; facebook?: string; youtube?: string };
+  social?: { instagram?: string; facebook?: string; youtube?: string; youtubeChannelId?: string };
   contactEmail?: string;
 };
 
@@ -63,6 +63,8 @@ export type Section =
   | (Base & { type: "gallery"; images: { image: string; alt?: string }[] })
   | (Base & { type: "banner"; button?: Link })
   | (Base & { type: "social"; image?: string })
+  | (Base & { type: "youtube"; count?: number })
+  | (Base & { type: "instagram"; posts: string[] })
   | (Base & {
       type: "contact";
       cardTitle?: string;

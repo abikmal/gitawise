@@ -65,6 +65,8 @@ social:
   instagram: https://www.instagram.com/gitawiselearnrise/
   facebook: https://www.facebook.com/share/1FJXxbz196/?mibextid=wwXIfr
   youtube: https://www.youtube.com/@GitaWise
+  # Used to show the latest videos automatically. Only change if the channel changes.
+  youtubeChannelId: UC8qlTA-5vO76Xcxa5jXdCVg
 
 # Where the contact form sends messages (to confirm).
 contactEmail: ""

@@ -43,6 +43,23 @@ sections:
       - { image: /images/annual-day-drama.jpg, alt: Annual Day drama }
       - { image: /images/altar-decoration.jpg, alt: Altar decorations for the bhajan concert }
 
+  - type: youtube
+    eyebrow: Watch
+    title: Latest from our YouTube channel
+    text: New videos appear here automatically.
+    count: 6
+
+  - type: instagram
+    background: soft
+    eyebrow: "@gitawiselearnrise"
+    title: On Instagram
+    text: Moments from our classes, celebrations and pilgrimages.
+    # Paste links to the Instagram posts you want to show (newest first).
+    posts:
+      - https://www.instagram.com/reel/Dg6NSy9I2oc/
+      - https://www.instagram.com/reel/DgyKDdwzZTD/
+      - https://www.instagram.com/p/DgwH3yVHJrT/
+
   - type: social
     background: warm
     title: Follow Life at GitaWise

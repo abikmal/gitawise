@@ -3,6 +3,8 @@ import { Button } from "./button";
 import { Photo } from "./photo";
 import { Lines, Paragraphs } from "./rich-text";
 import { ContactForm } from "./contact-form";
+import { YouTubeFeed } from "./youtube-feed";
+import { InstagramPosts } from "./instagram-posts";
 
 function Heading({ eyebrow, title, text, center = true }: { eyebrow?: string; title?: string; text?: string; center?: boolean }) {
   if (!eyebrow && !title && !text) return null;
@@ -169,6 +171,41 @@ function SectionView({ section, site, first }: { section: Section; site: SiteSet
               </div>
             </div>
             <Photo src={section.image} alt={section.title} className="split-img" sizes="(max-width: 850px) 100vw, 50vw" />
+          </div>
+        </Wrapper>
+      );
+
+    case "youtube":
+      if (!site.social?.youtubeChannelId) return null;
+      return (
+        <Wrapper section={section}>
+          <div className="wrap">
+            <Heading eyebrow={section.eyebrow} title={section.title} text={section.text} />
+            <YouTubeFeed channelId={site.social.youtubeChannelId} count={section.count ?? 6} channelUrl={site.social.youtube} />
+            {site.social.youtube && (
+              <p className="center feed-more">
+                <a className="link" href={site.social.youtube} target="_blank" rel="noopener noreferrer">
+                  More on our YouTube channel ↗
+                </a>
+              </p>
+            )}
+          </div>
+        </Wrapper>
+      );
+
+    case "instagram":
+      return (
+        <Wrapper section={section}>
+          <div className="wrap">
+            <Heading eyebrow={section.eyebrow} title={section.title} text={section.text} />
+            <InstagramPosts posts={section.posts ?? []} />
+            {site.social?.instagram && (
+              <p className="center feed-more">
+                <a className="link" href={site.social.instagram} target="_blank" rel="noopener noreferrer">
+                  Follow us on Instagram ↗
+                </a>
+              </p>
+            )}
           </div>
         </Wrapper>
       );
